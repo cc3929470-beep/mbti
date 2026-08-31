@@ -215,3 +215,4 @@ with col_bottom2:
     st.metric(label="🚀 미래 성장성", value="HIGH", delta="상승세")
 with col_bottom3:
     st.metric(label="🎁 행복 지수", value="100점", delta="매우 만족")
+
